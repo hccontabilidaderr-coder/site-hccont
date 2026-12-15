@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HCCont · Contabilidade Digital</title>
+<meta name="claude:search" content="Site institucional da HCCont, escritório de contabilidade digital: apresentação, serviços para MEI, prestadoras de serviço, salões e profissionais da beleza, da saúde e do direito, passo a passo do atendimento, atendimento pelo celular, perguntas frequentes e contato por WhatsApp. Inclui contabilidade para beleza e bem-estar e para o modelo salão-parceiro (Lei 13.352/2016). Visual em areia, cacau, dourado e sálvia com logo em arco. Landing page de contadora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F2EA,#2A1F18);--alt:light-dark(#EDE4D6,#3B2A20);--calm:light-dark(#E6ECE3,#30372E);--deep:light-dark(#3B2A20,#1E1611);--ink:light-dark(#3B2A20,#F7F2EA);--mut:light-dark(#6B5444,#CDBFAF);--gold:light-dark(#B8925A,#C9A56E);--gink:light-dark(#7E6030,#D4B483);--sage:#8FA38A;--sd:light-dark(#4F6B55,#A9BDA3);--onsd:light-dark(#F7F2EA,#2A1F18);--line:light-dark(#D9CDBB,#4A3A2F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 Sora,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6.4vw,64px);line-height:1.12}h2{font-size:clamp(32px,4.6vw,46px);margin-bottom:22px}h3{font-size:26px;font-weight:600;margin-bottom:6px}
+h1 em,h2 em{font-style:italic;color:var(--gink)}
+p{margin:0 0 12px}b,strong{font-weight:600}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;background:var(--sd);color:var(--onsd);border:1.5px solid var(--sd)}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
+.deep .btn.o{color:#F7F2EA;border-color:#F7F2EA}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.top{background:var(--bg);position:sticky;top:0;z-index:4;border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:38px;height:44px;flex:none}
+.logo span{display:grid;line-height:1}
+.logo b{font:600 26px "Cormorant Garamond",serif}
+.logo small{font-size:8.5px;letter-spacing:.2em;font-weight:600;color:var(--mut);margin-top:3px}
+.menu{display:flex;gap:22px;font-size:15px}.menu a{text-decoration:none;padding:10px 0;font-weight:400}
+@media(max-width:820px){.menu{display:none}}
+.hero{padding:48px 0 64px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--gink);margin-bottom:16px}
+.hero p.lead{font-size:19px;color:var(--mut);max-width:32em;margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 20px 20px;background:var(--alt);position:relative;overflow:hidden;max-width:460px;width:100%;justify-self:center;border:1.5px solid var(--gold)}
+.arch svg{position:absolute;inset:0;width:100%;height:100%}
+.seal{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);background:var(--deep);color:#F7F2EA;border-radius:999px;padding:10px 20px;font-size:13px;white-space:nowrap}
+.seal b{color:#D4B483}
+@media(max-width:820px){.hero .w{grid-template-columns:minmax(0,1fr)}.arch{max-width:340px}}
+section{padding:80px 0}
+.alt{background:var(--alt)}.calm{background:var(--calm)}
+.deep{background:var(--deep);color:#F7F2EA}
+.deep h2 em{color:#D4B483}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px}
+.card{background:var(--bg);border-radius:20px;padding:26px}
+.alt .card{background:var(--bg)}
+.card p{color:var(--mut);font-size:16px;margin:0}
+.card i{display:block;width:34px;height:2px;background:var(--gold);margin-bottom:18px}
+.pub{display:flex;flex-wrap:wrap;gap:10px;margin:-6px 0 30px}
+.pub span{border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:14px;background:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px}
+.steps b{display:block;font-variant-numeric:lining-nums;font:500 58px/1 "Cormorant Garamond",serif;color:var(--gink);margin-bottom:8px}
+.steps p{color:var(--mut);font-size:16px}
+.app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+@media(max-width:820px){.app{grid-template-columns:minmax(0,1fr)}}
+.app ul{list-style:none;padding:0;margin:0}
+.app li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative}
+.app li::before{content:"";position:absolute;left:0;top:17px;width:20px;height:20px;border-radius:50%;background:var(--sd);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10'/%3E%3C/svg%3E")}
+.app li::after{content:"";position:absolute;left:6px;top:21px;width:8px;height:5px;border-left:2px solid var(--onsd);border-bottom:2px solid var(--onsd);transform:rotate(-45deg)}
+.phone{max-width:300px;margin:0 auto;border:10px solid #3B2A20;border-radius:38px;overflow:hidden;background:#F7F2EA;color:#3B2A20}
+.phone .h{background:#3B2A20;color:#F7F2EA;padding:20px 16px 16px;font:500 24px "Cormorant Garamond",serif}
+.phone .h small{display:block;font:300 11px Sora,sans-serif;color:#D4B483;margin-top:2px}
+.phone .k{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}
+.phone .k div{background:#EDE4D6;border-radius:12px;padding:10px;font-size:11px;color:#6B5444}
+.phone .k b{display:block;font:500 30px/1 "Cormorant Garamond",serif;color:#4F6B55}
+.phone .k .r b{color:#9A5034}
+.phone .l{padding:0 12px 18px;font-size:12px}.phone .l div{border-bottom:1px solid #D9CDBB;padding:9px 0;display:flex;justify-content:space-between;gap:6px}
+.phone .l em{font-style:normal;color:#4F6B55;font-weight:600}
+.quem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px;align-items:center}
+@media(max-width:820px){.quem{grid-template-columns:minmax(0,1fr)}}
+.quem .sig{font:italic 500 46px/1 "Cormorant Garamond",serif}
+.quem .sig small{display:block;font:600 12px Sora,sans-serif;letter-spacing:.14em;color:var(--gink);margin-top:12px;font-style:normal}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:400;font-size:18px;min-height:32px}
+details p{margin-top:10px;color:var(--mut)}
+.contato{text-align:center}
+.contato p{opacity:.9;max-width:34em;margin:0 auto 28px;font-size:19px}
+.contato .cta{justify-content:center}
+.contato .btn{background:#D4B483;color:#3B2A20;border-color:#D4B483}
+.info{margin-top:28px;font-size:15px;opacity:.85}
+footer{padding:28px 0;font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="top"><div class="w">
+ <a class="logo" href="#inicio" aria-label="HCCont Contabilidade Digital">
+  <svg viewBox="0 0 38 44" aria-hidden="true"><path d="M3 43V19a16 16 0 0 1 32 0v24" fill="none" stroke="var(--gold)" stroke-width="2.2"/><text x="19" y="34" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="600" font-size="17" fill="currentColor">HC</text></svg>
+  <span><b>HCCont</b><small>CONTABILIDADE DIGITAL</small></span>
+ </a>
+ <nav class="menu"><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#app">Atendimento digital</a><a href="#quem">Quem cuida</a><a href="#contato">Contato</a></nav>
+</div></div>
+
+<header class="hero" id="inicio"><div class="w">
+ <div>
+  <div class="lbl">LEVEZA QUE ORGANIZA</div>
+  <h1>Você cuida do seu trabalho. <em>A gente cuida da burocracia.</em></h1>
+  <p class="lead">Contabilidade digital para prestadoras de serviço, salões e profissionais da beleza e do bem-estar, lojas digitais, advogadas, psicólogas, médicas e MEI. Impostos, guias e prazos organizados, com uma contadora que responde no WhatsApp.</p>
+  <div class="cta"><a class="btn" href="https://wa.me/5595981204212?text=Ol%C3%A1%2C%20Helen!%20Vim%20pelo%20site%20e%20quero%20saber%20como%20funciona%20a%20contabilidade%20da%20HCCont." target="_blank" rel="noopener">Falar no WhatsApp</a><a class="btn o" href="#servicos">Ver serviços</a></div>
+ </div>
+ <div class="arch" role="img" aria-label="Ilustração em arco com documentos organizados, um ramo de sálvia e um celular com guias em dia">
+  <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+   <path d="M-20 360c80-40 150 30 230-10s140-40 210 0v170H-20z" fill="#8FA38A" opacity=".35"/>
+   <path d="M-20 400c90-30 160 30 240-5s130-30 200 5v120H-20z" fill="#8FA38A" opacity=".5"/>
+   <g transform="rotate(-7 160 250)"><rect x="70" y="150" width="170" height="215" rx="10" fill="#E6DCCB"/></g>
+   <rect x="92" y="140" width="170" height="215" rx="10" fill="#FBF8F3"/>
+   <rect x="114" y="168" width="96" height="10" rx="5" fill="#3B2A20"/>
+   <g fill="#D9CDBB"><rect x="114" y="196" width="124" height="7" rx="3.5"/><rect x="114" y="212" width="112" height="7" rx="3.5"/><rect x="114" y="228" width="120" height="7" rx="3.5"/></g>
+   <path d="M118 300c16-20 28 8 42-6s20-8 32 4" stroke="#7E6030" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+   <rect x="114" y="314" width="90" height="1.5" fill="#B8925A"/>
+   <rect x="238" y="200" width="104" height="186" rx="20" fill="#3B2A20"/>
+   <rect x="246" y="212" width="88" height="162" rx="13" fill="#F7F2EA"/>
+   <rect x="246" y="212" width="88" height="32" rx="13" fill="#4F6B55"/><rect x="246" y="232" width="88" height="12" fill="#4F6B55"/>
+   <g fill="#EDE4D6"><rect x="254" y="254" width="34" height="30" rx="7"/><rect x="292" y="254" width="34" height="30" rx="7"/></g>
+   <circle cx="271" cy="269" r="7" fill="#4F6B55"/><path d="M267.5 269l2.5 2.5 4.5-5" stroke="#F7F2EA" stroke-width="2" fill="none"/>
+   <circle cx="309" cy="269" r="7" fill="#4F6B55"/><path d="M305.5 269l2.5 2.5 4.5-5" stroke="#F7F2EA" stroke-width="2" fill="none"/>
+   <g fill="#D9CDBB"><rect x="254" y="296" width="72" height="7" rx="3.5"/><rect x="254" y="310" width="58" height="7" rx="3.5"/><rect x="254" y="324" width="66" height="7" rx="3.5"/></g>
+   <path d="M70 120c10 60 4 120-6 180" stroke="#4F6B55" stroke-width="2.5" fill="none"/>
+   <g fill="#8FA38A"><ellipse cx="80" cy="150" rx="16" ry="7" transform="rotate(-35 80 150)"/><ellipse cx="56" cy="180" rx="16" ry="7" transform="rotate(35 56 180)"/><ellipse cx="80" cy="210" rx="16" ry="7" transform="rotate(-35 80 210)"/><ellipse cx="54" cy="240" rx="16" ry="7" transform="rotate(35 54 240)"/></g>
+   <circle cx="330" cy="110" r="26" fill="#B8925A" opacity=".85"/>
+  </svg>
+  <div class="seal">Helen Cristina · <b>CRC-RR 001589/0</b></div>
+ </div>
+</div></header>
+
+<section class="alt" id="servicos"><div class="w">
+ <h2>O que sai das <em>suas costas</em></h2>
+ <div class="pub"><span>Prestadoras de serviço</span><span>Beleza e bem-estar</span><span>Lojas digitais</span><span>Advogadas</span><span>Psicólogas</span><span>Médicas</span><span>MEI</span></div>
+ <div class="grid" id="sv"></div>
+</div></section>
+
+<section id="como"><div class="w">
+ <h2>Como funciona</h2>
+ <div class="steps" id="st"></div>
+</div></section>
+
+<section class="calm" id="app"><div class="w app">
+ <div>
+  <h2>Sua empresa <em>na palma da mão</em></h2>
+  <p>Você acompanha guias, prazos e documentos sem precisar ligar para perguntar.</p>
+  <ul>
+   <li>Guias e lembretes de vencimento pelo WhatsApp</li>
+   <li>Envio de notas e documentos sem papelada</li>
+   <li>Contratos e procurações com assinatura eletrônica</li>
+   <li>Uma contadora que conhece a sua empresa pelo nome</li>
+  </ul>
+ </div>
+ <div class="phone" aria-hidden="true">
+  <div class="h">Minha empresa<small>Tudo em dia este mês</small></div>
+  <div class="k"><div><b>3</b>Guias do mês</div><div class="r"><b>1</b>Vence hoje</div><div><b>2</b>Docs enviados</div><div><b>0</b>Pendências</div></div>
+  <div class="l"><div><span>DAS · comp. 11/2026</span><em>Pago</em></div><div><span>Folha de pagamento</span><em>Enviada</em></div><div><span>Contrato de serviços</span><em>Assinado</em></div></div>
+ </div>
+</div></section>
+
+<section id="quem"><div class="w quem">
+ <div class="sig">Helen Cristina<small>CONTADORA · HCCONT · CRC-RR 001589/0</small></div>
+ <div>
+  <h2>Quem <em>cuida</em> de você</h2>
+  <p>A HCCont nasceu para tirar o peso da burocracia de quem já tem empresa ou quer empreender. Aqui você fala direto comigo: sem central de atendimento, sem juridiquês, com orientação baseada na legislação e explicada com calma.</p>
+ </div>
+</div></section>
+
+<section class="alt" id="duvidas"><div class="w" style="max-width:860px">
+ <h2>Dúvidas frequentes</h2>
+ <div id="fq"></div>
+</div></section>
+
+<section class="deep contato" id="contato"><div class="w">
+ <h2>Empreender pode ser <em>mais leve.</em></h2>
+ <p>Conte o que você precisa: abrir o CNPJ, trocar de contador, regularizar pendências ou organizar o Imposto de Renda.</p>
+ <div class="cta"><a class="btn" href="https://wa.me/5595981204212?text=Ol%C3%A1%2C%20Helen!%20Vim%20pelo%20site%20e%20quero%20saber%20como%20funciona%20a%20contabilidade%20da%20HCCont." target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="btn o" href="https://www.instagram.com/hccont.contabilidade/" target="_blank" rel="noopener">@hccont.contabilidade</a></div>
+ <p class="info">WhatsApp (95) 98120-4212 · hccontabilidaderr@gmail.com · Atendimento em todo o Brasil</p>
+</div></section>
+
+<footer><div class="w"><span>HCCont · Contabilidade Digital · Helen Cristina, CRC-RR 001589/0</span><span>Leveza que organiza.</span></div></footer>
+
+<script>
+{
+const sv=[['Abertura de empresa','CNPJ, inscrições e a escolha do regime certo desde o primeiro dia.'],['MEI','DAS mensal, declaração anual e acompanhamento do limite de faturamento.'],['Simples Nacional','Apuração, guias no seu WhatsApp e acompanhamento do fator R.'],['Departamento pessoal','Folha, pró-labore, admissões, férias e eSocial organizados.'],['Fiscal e tributário','Notas fiscais, obrigações acessórias e planejamento para pagar só o necessário.'],['Imposto de Renda','Declaração de pessoa física, carnê-leão e resposta a malha fina.'],['Beleza e bem-estar','Salões, barbearias, estúdios de estética, clínicas de bem-estar e espaços de terapias: regime certo para a atividade, notas e rotina fiscal em dia.'],['Salão-parceiro (Lei 13.352/2016)','Contratos de parceria por escrito, profissionais parceiros formalizados como MEI e separação da parte do salão e da parte do profissional, para cada um pagar imposto só sobre o que é seu.']];
+document.getElementById('sv').innerHTML=sv.map(s=>`<div class="card"><i></i><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+const st=[['Conversa','Você me conta como trabalha e o que está pesando.'],['Proposta','Escopo e valor por escrito, sem letra miúda.'],['Contrato digital','Assinatura eletrônica, direto pelo celular.'],['Rotina leve','Guias, prazos e documentos acompanhados todo mês.']];
+document.getElementById('st').innerHTML=st.map((s,i)=>`<div><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+const fq=[['Posso trocar de contador a qualquer momento?','Sim. Eu cuido da transição e peço ao escritório anterior os documentos e o histórico da sua empresa.'],['Vocês atendem fora de Roraima?','Sim. O atendimento é digital: documentos, contratos e guias circulam pelo celular.'],['O MEI precisa de contador?','Não é obrigatório, mas o acompanhamento evita multas, controla o limite de faturamento e prepara a mudança para ME quando chegar a hora.'],['O que é a Lei do Salão-Parceiro?','É a Lei 13.352/2016. Ela permite que salões, barbearias e estúdios trabalhem com cabeleireiros, manicures, esteticistas e outros profissionais como parceiros, e não como empregados, desde que exista um contrato de parceria por escrito. O contrato define a parte de cada um em cada atendimento e precisa ser homologado pelo sindicato da categoria. Sem esse contrato, ou se o parceiro trabalhar como empregado, a parceria pode ser considerada vínculo de emprego. Eu monto essa estrutura e organizo a parte fiscal do salão e dos parceiros.'],['Como envio meus documentos?','Por WhatsApp, e-mail ou link de envio. Tudo fica organizado no cadastro da sua empresa.']];
+document.getElementById('fq').innerHTML=fq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
