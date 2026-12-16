@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal do Cliente · HCCont</title>
+<meta name="description" content="Portal do Cliente HCCont: o que enviar todo mês, datas de vencimento e envio de documentos pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F2EA,#2A1F18);--alt:light-dark(#EDE4D6,#3B2A20);--calm:light-dark(#E6ECE3,#30372E);--card:light-dark(#FFFDF9,#332620);--ink:light-dark(#3B2A20,#F7F2EA);--mut:light-dark(#6B5444,#CDBFAF);--gold:light-dark(#B8925A,#C9A56E);--gink:light-dark(#7E6030,#D4B483);--sd:light-dark(#4F6B55,#A9BDA3);--onsd:light-dark(#F7F2EA,#2A1F18);--line:light-dark(#D9CDBB,#4A3A2F)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.6 Sora,"Segoe UI",system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+h1{font-size:clamp(36px,6vw,52px)}h1 em,h2 em{font-style:italic;color:var(--gink)}
+h2{font-size:clamp(28px,4vw,36px);margin:0 0 16px}h3{font-size:22px;font-weight:600;margin:0 0 8px}
+b{font-weight:600}a{color:inherit}
+.w{max-width:880px;margin:0 auto;padding:0 18px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:3}
+.top .w{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:10px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:34px;height:40px;flex:none}.logo span{display:grid;line-height:1}
+.logo b{font:600 24px "Cormorant Garamond",serif}.logo small{font-size:8px;letter-spacing:.2em;font-weight:600;color:var(--mut);margin-top:3px}
+.voltar{font-size:14px;text-decoration:none;color:var(--sd);font-weight:600;padding:10px 0}
+.hero{padding:36px 0 18px}.lbl{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--gink);margin-bottom:10px}
+.hero p{color:var(--mut);max-width:36em;margin:14px 0 0}
+section{padding:22px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
+.tabs button{font:600 14px Sora,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--sd);border-color:var(--sd);color:var(--onsd)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:14px}
+.card.calm{background:var(--calm);border-color:transparent}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+ul.ck li:first-child{border-top:0}
+ul.ck input{width:20px;height:20px;accent-color:var(--sd);margin-top:3px;flex:none}
+ul.ck label{cursor:pointer}
+.prazo{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.prazo div{background:var(--alt);border-radius:14px;padding:14px}
+.prazo strong{display:block;font:600 30px/1 "Cormorant Garamond",serif;color:var(--gink);font-variant-numeric:lining-nums}
+.prazo span{font-size:14px;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;background:var(--sd);color:var(--onsd);border:0}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.nota{font-size:13px;color:var(--mut);margin-top:10px}
+details{border-top:1px solid var(--line);padding:14px 0}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;list-style-position:outside}
+details p{margin:10px 0 0;color:var(--mut)}
+footer{padding:30px 0 40px;font-size:13px;color:var(--mut);text-align:center}
+</style>
+</head>
+<body>
+<div class="top"><div class="w">
+ <a class="logo" href="/" aria-label="HCCont Contabilidade Digital, voltar ao site">
+  <svg viewBox="0 0 38 44" aria-hidden="true"><path d="M3 43V19a16 16 0 0 1 32 0v24" fill="none" stroke="var(--gold)" stroke-width="2.2"/><text x="19" y="34" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="600" font-size="17" fill="currentColor">HC</text></svg>
+  <span><b>HCCont</b><small>PORTAL DO CLIENTE</small></span>
+ </a>
+ <a class="voltar" href="/">← Voltar ao site</a>
+</div></div>
+
+<main>
+<div class="hero"><div class="w">
+ <div class="lbl">PORTAL DO CLIENTE</div>
+ <h1>Sua rotina <em>em dia</em>, sem complicação.</h1>
+ <p>Escolha o seu perfil e veja o que enviar, até quando pagar e como falar com a gente. Salve esta página na tela inicial do celular para ter sempre à mão.</p>
+</div></div>
+
+<section><div class="w">
+ <h2>Qual é o <em>seu perfil?</em></h2>
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <div id="painel" role="tabpanel"></div>
+</div></section>
+
+<section><div class="w">
+ <h2>Datas que <em>todo mundo</em> deve lembrar</h2>
+ <div class="prazo" id="anuais"></div>
+ <p class="nota">Quando a data cai em fim de semana ou feriado, o vencimento pode mudar. Confira sempre a data impressa na guia que enviamos.</p>
+</div></section>
+
+<section><div class="w">
+ <h2>Como <em>enviar</em> seus documentos</h2>
+ <div class="card calm">
+  <ul class="ck" style="margin-bottom:6px">
+   <li><span>📄 Prefira <b>PDF ou XML</b> das notas. Se for foto, que esteja nítida e completa.</span></li>
+   <li><span>🗂️ Mande tudo do mês <b>de uma vez</b>, com o nome da empresa na mensagem.</span></li>
+   <li><span>🔒 Nunca envie senhas por mensagem. Quando precisarmos de acesso, combinamos juntos o jeito seguro.</span></li>
+  </ul>
+  <div class="cta"><a class="btn" id="zap" target="_blank" rel="noopener" href="#">Enviar pelo WhatsApp</a><a class="btn o" href="mailto:hccontabilidaderr@gmail.com?subject=Documentos%20do%20m%C3%AAs">Enviar por e-mail</a></div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <h2>Dúvidas <em>rápidas</em></h2>
+ <details><summary>Perdi o prazo do DAS. E agora?</summary><p>Não se preocupe: a guia pode ser emitida de novo com multa e juros. Fale com a gente pelo WhatsApp que enviamos a guia atualizada.</p></details>
+ <details><summary>Vendi ou prestei serviço sem emitir nota. Preciso avisar?</summary><p>Sim. Todo faturamento entra na apuração, com ou sem nota. Avise o valor e a data para não dar diferença depois.</p></details>
+ <details><summary>Vou contratar um funcionário. O que faço?</summary><p>Avise antes do primeiro dia de trabalho. O registro no eSocial precisa ser feito até o dia anterior ao início. Mande documentos pessoais, cargo, salário e horário.</p></details>
+ <details><summary>Abri uma conta bancária nova ou mudei de endereço.</summary><p>Avise a gente. Mudanças de endereço, sócios ou atividade podem exigir alteração no CNPJ e nas inscrições.</p></details>
+</div></section>
+</main>
+
+<footer><div class="w">HCCont · Contabilidade Digital · Helen Cristina, CRC-RR 001589/0<br><a href="/">www.hccontdigital.com.br</a> · Leveza que organiza.</div></footer>
+
+<script>
+{
+const P={
+ mei:{n:'MEI',prazos:[['20','Pagar o DAS-MEI do mês anterior'],['20','Preencher o relatório mensal de receitas']],
+  ck:['Notas fiscais emitidas no mês (ou o valor vendido sem nota)','Notas de compras e despesas','Comprovante de pagamento do DAS-MEI','Avisar se o faturamento aumentou muito: o MEI tem limite anual']},
+ simples:{n:'Simples Nacional',prazos:[['5','Enviar os documentos do mês anterior para a HCCont'],['20','Pagar o DAS do mês anterior']],
+  ck:['XML ou PDF das notas emitidas','XML ou PDF das notas de compra','Extratos bancários do mês','Comprovantes de despesas (aluguel, energia, internet)','Contratos novos, empréstimos ou financiamentos']},
+ func:{n:'Com funcionários',prazos:[['5º dia útil','Pagar os salários'],['15','Envio dos eventos da folha ao eSocial (a HCCont faz)'],['20','Pagar FGTS e INSS/IRRF da folha'],['25','Enviar faltas, horas extras e atestados do mês']],
+  ck:['Faltas, atrasos e horas extras de cada funcionário','Atestados médicos','Admissões: avisar antes do primeiro dia de trabalho','Demissões: avisar no mesmo dia da decisão','Férias: avisar com 30 dias de antecedência']},
+ salao:{n:'Salão-parceiro',prazos:[['5','Enviar o relatório de atendimentos e repasses'],['20','Pagar o DAS do salão']],
+  ck:['Relatório de atendimentos por profissional parceiro','Comprovantes de repasse da cota-parte de cada parceiro','Notas ou documentos fiscais dos parceiros','Contrato de parceria por escrito e homologado para cada profissional novo','Avisar entrada ou saída de parceiros']},
+ pf:{n:'Imposto de Renda (pessoa física)',prazos:[['Mar–Mai','Período de entrega (a Receita confirma as datas todo ano)']],
+  ck:['Informes de rendimentos (salário, aposentadoria, bancos, corretoras)','Recibos de médicos, dentistas e planos de saúde com CPF ou CNPJ','Comprovantes de escola e faculdade','Documentos de compra ou venda de imóveis e veículos','CPF e dados dos dependentes','Recibo da declaração do ano passado']}
+};
+const tabs=document.getElementById('tabs'),pn=document.getElementById('painel'),zap=document.getElementById('zap');
+const mes=(()=>{const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-1);return d.toLocaleDateString('pt-BR',{month:'long',year:'numeric'})})();
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function show(k){
+ const p=P[k];localStorage.setItem('hc_perfil',k);
+ [...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+ pn.innerHTML=`<div class="card"><h3>Prazos de ${esc(p.n)}</h3><div class="prazo">${p.prazos.map(([d,t])=>`<div><strong>${/^\d+$/.test(d)?'Dia '+d:esc(d)}</strong><span>${esc(t)}</span></div>`).join('')}</div></div>
+ <div class="card"><h3>O que enviar${k==='pf'?'':' todo mês'}</h3><ul class="ck">${p.ck.map((c,i)=>`<li><input type="checkbox" id="c${i}"><label for="c${i}">${esc(c)}</label></li>`).join('')}</ul><p class="nota">Use a lista para conferir antes de enviar. As marcações ficam só no seu celular.</p></div>`;
+ const msg=k==='pf'?'Olá, Helen! Estou enviando os documentos para o meu Imposto de Renda.':`Olá, Helen! Sou cliente (${p.n}) e estou enviando os documentos de ${mes}. Empresa: `;
+ zap.href='https://wa.me/5595981204212?text='+encodeURIComponent(msg);
+}
+Object.entries(P).forEach(([k,p])=>{const b=document.createElement('button');b.type='button';b.role='tab';b.dataset.k=k;b.textContent=p.n;b.onclick=()=>show(k);tabs.append(b)});
+show(P[localStorage.getItem('hc_perfil')]?localStorage.getItem('hc_perfil'):'mei');
+document.getElementById('anuais').innerHTML=[['31/03','DEFIS (empresas do Simples)'],['31/05','DASN-SIMEI (declaração anual do MEI)'],['30/11','1ª parcela do 13º salário'],['20/12','2ª parcela do 13º salário']].map(([d,t])=>`<div><strong>${d}</strong><span>${t}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
